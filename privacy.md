@@ -25,6 +25,10 @@ Seats & Beats asks for access to Apple Music only to search for songs, play them
 
 If you ask it to, Seats & Beats saves its playlist cover images to your photo library. It only adds images and never reads your photos.
 
+## Camera
+
+**Camera (Seats & Beats Pro, only if you scan song lists).** The song-list cards you print each carry a square code. It holds a code for the rider, a short code for the list, the card's version and the day it was printed: never a name or a song. When you scan the song lists your riders hand back, the camera's pictures are read on your iPhone and then thrown away; they are never saved, sent or shared. What the app read (which songs were ticked, the new songs written, and small pictures of the handwriting so you can check them) stays on your iPhone, outside iCloud and outside your iPhone's backup, until you apply it, mark the rider done or tap Clear. Erase all data removes it. A support file you choose to send counts how many cards are waiting, never what they say.
+
 ## Location
 
 Seats & Beats uses your location only if you turn on GPS, which is optional and off unless you turn it on. iPhone asks for your permission ("While Using the App") when you do. The app never asks for "Always".
