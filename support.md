@@ -10,6 +10,8 @@ You can also read the whole [Driver's Guide](guide) here.
 
 **Do I need Apple Music?** To play music, yes: an Apple Music subscription on your iPhone. The seating chart works without one.
 
+**What does Seats & Beats Pro add?** Seating and the paperwork of the bus: seating charts, rider notes and the after-run checklist, incidents, reports, weekly rewards, bus cards, and printing and scanning riders' song lists. All of the music is free. To change or cancel Pro, open **Settings**, then **Seats & Beats Pro**, then **Manage subscription**.
+
 **Where is my data?** On your iPhone and in your own private iCloud. Nobody else can see it, including the developer. See the [privacy policy](privacy).
 
 **I got a new iPhone.** Sign in with the same Apple Account and turn on iCloud for Seats & Beats. Your riders, charts and songs come back by themselves.

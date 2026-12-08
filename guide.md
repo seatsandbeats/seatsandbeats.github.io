@@ -1,6 +1,8 @@
 # Seats & Beats — Driver's Guide
 
-Seats & Beats is an iPhone app for school bus drivers. Each rider has a list of songs, and Seats & Beats plays one a day, taking turns. It builds an Apple Music playlist for each weekday in bus-stop order, so each rider hears their song while riding. It plays them from the **Now Playing** screen, keeps the rotation fair, keeps your bus's seating chart, and backs everything up to your private iCloud.
+Seats & Beats is an iPhone app for school bus drivers. Each rider has a list of songs, and Seats & Beats plays one a day, taking turns. It builds an Apple Music playlist for each weekday in bus-stop order, so each rider hears their song while riding. It plays them from the **Now Playing** screen, keeps the rotation fair, and backs everything up to your private iCloud.
+
+Seats & Beats is free: riders, stops, runs, schools, all of the music and GPS. **Seats & Beats Pro** adds seating and the paperwork of the bus: seating charts, rider notes and the after-run checklist, incidents, reports, weekly rewards and bus cards. Pro is $9.99 a year, with a free first month if you haven't had it before. Drivers who had the app before version 1.3 keep Pro free, for good. See **Free and Pro**.
 
 Only you use the app. The five tabs are **Week**, **Riders**, **Seats**, **Songs** and **Route**. **Settings** is the gear at the top right of every tab.
 
@@ -12,13 +14,15 @@ Do this once, before your first route. It takes about half an hour, plus the tim
 
 The first time you open Seats & Beats, a short welcome asks which parts of the app you'll use. Pick what helps you; you can change it later in Settings, then Parts of the app.
 
+Parts marked **Pro** need Seats & Beats Pro (a first month free if you haven't had it): see **Free and Pro**.
+
 Then the Week tab shows **Get the bus ready**, built from your choices. Tap a step to open its guided setup. Stop any time: the list remembers where you are.
 
 1. **Set up your runs.** For each run, its school, its stops and their times, one question at a time.
 2. **Add your first rider.** Their name, their stop, and the days they ride. More riders go in quickly from the + on the Riders tab.
 3. **Connect Apple Music** (with riders' music). Apple asks once. An Apple Music subscription is needed to play songs.
 4. **Choose their songs** (with riders' music), on the rider's card.
-5. **Set up your bus** (with the seating chart), in five steps.
+5. **Set up your bus** (with the seating chart, Pro), in five steps.
 
 Once your runs and a rider are in, the Week tab shows your week. Any step left over waits in a **Finish setting up** card at the top; tap × to hide it for good.
 
@@ -28,20 +32,44 @@ Everything you enter is saved on your iPhone and in your own iCloud.
 
 ### Parts of the app
 
-Seats & Beats is made of parts. Use the ones that help you. You choose them when you first open the app and can change them any time in Settings, then Parts of the app.
+Seats & Beats is made of parts. You choose them when you first open the app and can change them any time in Settings, then Parts of the app.
 
-- **Riders' music.** Each rider picks songs, and Apple Music plays one while they're on the bus. Off, there is no Songs tab and Apple Music is never asked for.
+- **Riders' music.** Each rider picks songs, and Apple Music plays one while they're on the bus. Off, there is no Songs tab.
 - **Seating chart.** A chart for each run, with seats you can print. Off, there is no Seats tab; its lists (incidents, reports, rewards, bus cards) move to the top of the Riders tab.
-- **Rider notes and the after-run checklist.** Marks (the words you use to note a ride), notes, and a quick check after each run.
+- **Rider notes and the after-run checklist.** Marks, notes, and a quick check after each run.
 - **Incident marker.** One tap saves the time while you drive. You write it up when you're parked.
 - **Reports.** A rider's report, or a summary for the principal.
 - **Weekly rewards.** Riders suggested for a weekly reward, fairly.
 - **Bus cards.** Who needs a bus card, who has asked, and who has one.
 - **GPS.** Learns where your stops are and suggests real stop times. It goes with riders' music; turn it on in Settings, then GPS.
 
+**Pro.** Seating, notes, incidents, reports, rewards and bus cards are Seats & Beats Pro, marked **Pro**. Without Pro, their switches stay as you set them, the **Seats** tab offers Pro, and the lists on the Riders tab are hidden. See **Free and Pro**.
+
 Turning a part off hides it everywhere. Nothing is deleted: turn it back on and everything is as you left it.
 
 While music is playing, the switches wait: stop the music first.
+
+### Free and Pro
+
+Seats & Beats is free. **Seats & Beats Pro** adds seating and the paperwork of the bus.
+
+**Free, for good.** Riders, stops, runs and schools, all of the music (requests, the plan, playlists, driver's picks, flags and blocks, Not riding today) and GPS. Apple's rules: music is never charged for.
+
+**Pro.** Seating charts for every run, printed or shared; rider notes, marks and the after-run checklist; up front today, the watch list and name tags; incidents, including **Mark incident** while you drive; reports; weekly rewards; bus cards.
+
+**The price.** $9.99 a year, with the first month free if you haven't had it before. It renews each year unless you cancel at least a day before. The **Seats** tab shows your country's price.
+
+**On the Week tab.** On Free, a **Seats & Beats Pro** card may show while you're parked; **×** hides it for two weeks. Three days before a free month renews, a card gives the date, the price and **Manage subscription**.
+
+**Had the app before 1.3?** Pro is yours free, for good. **Settings**, **Seats & Beats Pro** says "Pro, free for early users".
+
+**Family Sharing.** One subscription covers your family's iPhones.
+
+**Cancel or change it** in **Settings**, **Seats & Beats Pro**, **Manage subscription**, or in iPhone **Settings**, your name, **Subscriptions**.
+
+**New iPhone?** Tap **Restore Purchases** in **Settings**, **Seats & Beats Pro**.
+
+**Nothing is ever deleted.** If Pro ends, your charts, notes and incidents wait in your iCloud until you subscribe again. Pro never switches off during a run: it waits until you're parked.
 
 ### How the plan works
 
@@ -116,7 +144,7 @@ A **run** is one trip. On the **Route** tab, tap **+**. Enter each stop once, wi
 
 ### Riders' song lists
 
-Each rider has a list of up to 10 songs (5 to 15 with **Songs per rider** in **Settings**, the gear at the top right, under **Playlist options**). One plays each school day:
+Each rider has a list of up to 10 songs (5 to 15 with **Songs per rider** in **Settings**, the gear at the top right, then **Music and playlists**). One plays each school day:
 
 - **Every song gets a turn** before any repeats, and the one heard longest ago comes next. A new song comes first.
 - **One song a day, at most.**
@@ -125,17 +153,80 @@ Each rider has a list of up to 10 songs (5 to 15 with **Songs per rider** in **S
 - **On a full day**, Seats & Beats picks a shorter or shared song before anyone sits out.
 - **The week's plan stays the same** unless you change songs or shuffle.
 
-**Tap a song** to see when it plays next and last played, or to replace or remove it. **See lyrics in Apple Music** opens it in Music; tap ◀ Seats & Beats to return. A radio edit is listed first and marked.
+**Tap a song** to see when it plays next and last played, to replace or remove it, or to pin it to a day. **See lyrics in Apple Music** opens it in Music; tap ◀ Seats & Beats to return. A radio edit is listed first and marked.
 
-**Skips.** A song's page shows how often it was skipped in the last 4 weeks. Skipped it by mistake today? Under **Skipped today at…**, tap **Count it**: the rider then counts as having heard it, if it started while they were aboard. It's offered only that day.
+**Skips.** A song's page shows its skips in the last 4 weeks. Skipped it by mistake today? Under **Skipped today at…**, tap **Count it**: the rider then counts as having heard it, if it started while they were aboard. It's offered only that day.
 
 **A full list.** Adding a song asks which one it replaces; nothing changes until you confirm. To start over, tap **⋯** beside **Songs**, then **Remove all songs**.
 
 **Shuffle this week** on the **Week** tab moves songs to other days; today's stay put.
 
+### Pin a song to a day
+
+Want a Friday song for a rider? Tap the song on their card, then **Plays on**:
+
+- **Any day**: the song takes turns with the others.
+- **Every Monday** to **Every Friday**: the song plays that day only, every week. Their other songs take turns on the other days.
+- **On a date…**: the song plays once, on that school day. Before and after that week, it takes turns.
+
+A chip with the day or date shows in the rider's list.
+
+**One pinned song per day.** If another song has that day, you are asked first. A date beats a weekday: pin a song to a Friday's date and their every-Friday song sits that week out.
+
+**Days without it.** A song pinned to a day the rider doesn't ride never plays; the page warns you. If they're out all day on a pinned day, the song skips that week.
+
+**No song some days.** If a pin leaves the rider without a song on some days, its page says how many. Add a song to fill them.
+
+**When it doesn't fit.** If a pinned song doesn't fit that day's ride, another of their songs plays, and the day's page says so. One they heard the day before waits too.
+
+**Replace** a pinned song and the pin goes with it; removing a song removes its pin.
+
+### Printing song lists
+
+Riders can update their songs on paper. On the **Riders** tab, tap the **printer** button. Each rider says when their card was printed, or that their list changed since. **Changed lists start ticked**; riders not riding, or whose runs play no requests, don't. Riders with **no songs yet** start unticked: tick them, or **Select all**, for blank cards at the start of a year. **Changed only** ticks the changed lists again; **By run** ticks or unticks one run's riders. Tap a name to add or leave it out.
+
+Tap **Preview**, then **Share**: Print is on the share sheet. For one rider, tap **Print song list** on their card.
+
+**Each page holds four lists** with dashed lines to cut along. Each list has:
+
+- the rider's name
+- their songs, numbered, each with a box under **Remove** to tick
+- blank numbered lines to write new songs, up to your **Songs per rider**
+- "More songs? Write them on the back."
+
+**The square code** opens that rider's card: point your iPhone's Camera at it and tap the link. It holds codes for the rider and the list, the card's version and the print day: never a name or a song.
+
+When the papers come back, scan them: see Scanning returned song lists. Older cards can't be scanned.
+
+Pages suit a black-and-white printer and leave your phone only when you send them.
+
+Part of Seats & Beats Pro.
+
+### Scanning returned song lists
+
+The app can read the lists riders hand back. It only suggests: nothing changes until you tap **Apply**.
+
+**Scan.** On the **Riders** tab, tap the **printer** button, then **Scan returned lists**, then the **Scan** button at the top right. Or tap **Scan returned lists** on a rider's card. Hold the iPhone over one cut card at a time. If a rider wrote on the back, scan it right after its own front, the same way up.
+
+**Review.** Each rider gets a row, like "remove 2 · 3 new". Open it:
+- **To remove**: clear ticks, already selected. Untick any to keep.
+- **Maybe ticked**: faint marks, with a picture. Select what you agree with.
+- **New songs**: the handwriting, what the app read, and up to 3 Apple Music matches. Tap the right one, **Search**, or **Skip**.
+
+Tap **Apply**. If songs come off, you're asked first. On a full list, new songs wait until you make room.
+
+**Good to know**
+- The square code says whose card it is; the app never guesses.
+- If a rider's songs changed after the card was printed, the app says so and lets you check each tick yourself.
+- A card from an older version of Seats & Beats can't be read: print a new one.
+- Rows wait on this iPhone until you apply them, tap **Done**, or tap **Clear**.
+- Pictures aren't kept. Erase all data removes what was read.
+
+Part of Seats & Beats Pro.
+
 ## Seating
 
-Your bus's seating chart: set it up, keep it right, and print it. Use it while you are parked.
+Your bus's seating chart: set it up, keep it right, and print it. Use it while you are parked. Everything in this section, from the chart to rider notes, incidents, reports, rewards and bus cards, is part of Seats & Beats Pro.
 
 ### Seating chart
 
@@ -163,7 +254,7 @@ Change it later in **⋯**, **Chart settings** (**Delete this chart…** asks fi
 
 **Your lists** are buttons under the title: your reward, **Incidents**, **Bus cards**, **Reports**. A number means something is waiting.
 
-**New phone?** Charts are in iCloud.
+Part of Seats & Beats Pro.
 
 ### Connections
 
@@ -182,7 +273,7 @@ Do not separate and Keep apart are rules: a re-work never breaks them. Move ride
 
 **Lifting a keep-apart.** Change or remove a **Keep apart** and the app reminds you to check. The next day the Week tab shows **Look again at Ava and Ben**, with **Open the chart**. It shows once more three days later, then stops. Their **Connections** pages say **Was kept apart · looking again**. Tap **Stop reminding me** to end it sooner.
 
-It shows only while you are parked.
+Part of Seats & Beats Pro.
 
 ### Re-working a chart
 
@@ -200,6 +291,8 @@ It shows only while you are parked.
 
 Other re-works keep friendships, then grade order, then boys and girls apart, then the fewest moves.
 
+Part of Seats & Beats Pro.
+
 ### Name tags to move
 
 If your board has name tags, this keeps the list of the ones to move. Use it parked.
@@ -211,6 +304,8 @@ If your board has name tags, this keeps the list of the ones to move. Use it par
 **Tick each tag** once you've moved it. It leaves the list, on your other devices too. **All done** ticks the rest, and asks first. Start at the front of the bus and work back.
 
 **When it starts.** The list begins when you tap **This is my chart**, so a new chart starts empty. Each chart has its own list. Seat changes from before this arrived aren't listed.
+
+Part of Seats & Beats Pro.
 
 ### Printing the chart
 
@@ -225,6 +320,8 @@ Tap **⋯**, then **Print or share**. Two choices appear. Then Print, Save to Fi
 
 A rider with no seat is still listed, so no name is left off. If a rider has no stop or school, the list says **no stop** or **no school**. Fix it under **Edit** on their card, then print again.
 
+Part of Seats & Beats Pro.
+
 ### Rider notes and marks
 
 **Add marks or a note.** On a rider's card, tap **Mark or note**, or tap a rider on the chart. Tap every mark that applies under **Good**, **Not good** or **Needs follow-up**; tap again to clear. Add a **Note**, saved with the first mark shown, and **With another rider** if two were involved. A note alone is fine. Tap **Save**.
@@ -235,13 +332,15 @@ A rider with no seat is still listed, so no name is left off. If a rider has no 
 
 **On a rider's card.** **Last 2 weeks** counts good rides, not good marks and follow-ups. An open follow-up shows under it until you tap **Done**. **History** lists marks, notes, seat changes, up front days, connections and the watch list. Tap a mark or note to change or **Remove** it (it asks first).
 
-**More**, **Add to my watch list** puts a rider on the **Watch list** chip on the Riders tab. It changes no seat or music.
+**More**, **Add to my watch list** puts a rider on the **Watch list** chip on the Riders tab.
 
 **Marks and the chart.** A re-work won't seat a rider with a recent Not good or follow-up mark beside a friend.
 
 **Your own marks.** Open **Seats → ⋯ → Chart settings → Rider marks**, or tap **Edit this list**, to add, rename, reorder or remove marks. Marks already given keep their wording.
 
 **Privacy.** Notes and marks stay in your iCloud. A support file shows only that a numbered rider had a mark, never names or your words.
+
+Part of Seats & Beats Pro.
 
 ### The after-run checklist
 
@@ -251,7 +350,7 @@ After a run, the **Week** tab asks one question, while you are parked: **How was
 
 **All good** checks the run in one tap.
 
-**Check riders** lists the run's riders A to Z. Tap **A to Z** above the list to switch to **By seat**, front to back (riders with no seat last). The phone remembers. Mark only what stood out:
+**Check riders** lists the run's riders A to Z. Tap **A to Z** above the list to switch to **By seat**, front to back. Mark only what stood out:
 
 - Tap a rider (Ben) to add marks or a note. What you saved shows under the name.
 - Marks and notes you saved today are listed first, under **Today**. Tap one to change it, or swipe it left to remove it. Removing asks first.
@@ -263,9 +362,11 @@ Unchecked runs are forgotten at midnight.
 
 **Up front on 3 days.** After a third day up front in a school week, a card offers **Look at it**: a re-work that moves their seat closer to the front. **×** hides it for that week.
 
+Part of Seats & Beats Pro.
+
 ### Marking an incident
 
-**Mark incident** saves the time with one tap; write it up later, parked, and the office can pull camera footage. It needs a seating chart.
+**Mark incident** saves the time with one tap; write it up later, parked. It needs a seating chart.
 
 #### The one tap
 
@@ -281,7 +382,9 @@ It asks nothing; taps within two minutes are one marker. It goes to the run play
 - **Action button:** in **Settings**, **Action Button**, **Shortcut**, **Mark incident**.
 - **Siri:** "Mark incident in Seats & Beats".
 
-Each works locked. With no music, stops come from your schedule, and the write-up says so.
+Each works locked. With no music, stops come from your schedule.
+
+If the marker is off, Siri says "The incident marker is off in Seats & Beats."
 
 #### Writing it up
 
@@ -291,11 +394,13 @@ The Week tab shows **1 incident to write up**. Or tap **Incidents** under the **
 
 #### The summary
 
-**Summary** makes text with the time, four minutes of footage either side, names and your words. **Copy** keeps it ten minutes; **Share…** sends it.
+**Summary** makes text with the time, four minutes of footage either side, names and your words.
+
+Part of Seats & Beats Pro.
 
 ### Reports
 
-Both are PDFs. Tap **Reports** under the **Seats** title (you need a seating chart). A rider's card then has **Share a report** too.
+Both are PDFs. Tap **Reports** under the **Seats** title. A rider's card then has **Share a report** too.
 
 #### Principal summary
 
@@ -316,6 +421,8 @@ Everything about one rider, newest first, over **Last 2 weeks**, **Last 30 days*
 
 The share sheet doesn't offer Copy, and the file is removed when it closes. A report leaves your iPhone only when you share it.
 
+Part of Seats & Beats Pro.
+
 ### Weekly rewards
 
 Suggests who earned a reward each week. Off until you turn it on; it needs a seating chart.
@@ -330,7 +437,7 @@ On weekdays, while parked, the Week tab shows a card with **Choose riders**. It 
 
 #### The list
 
-It covers last week: a point for each good ride (from runs you checked), two for each Good mark. The top scores are **Suggested**, ticked (unless nothing was recorded); ties go to whoever waited longest. The other groups start unticked. With no runs checked, Good marks decide.
+It covers last week: a point for each good ride (from runs you checked), two for each Good mark. The top scores are **Suggested**, ticked (unless nothing was recorded); ties go to whoever waited longest. With no runs checked, Good marks decide.
 
 **Everyone else** holds the rest, and why: at the monthly most, or nothing recorded. The limits only steer suggestions: tick anyone.
 
@@ -346,13 +453,15 @@ On a rider's card, the **Give a reward** button gives one now, outside the weekl
 
 At the bottom, see who got one in each of the last 12 weeks, and swipe left to remove one. Gave some before using this list? Tick them and tap **Add**.
 
+Part of Seats & Beats Pro.
+
 ### Bus cards
 
 Keeps track of which riders need a bus card, so the details are ready for your district's form.
 
 #### The list
 
-On the **Seats** tab, tap **Bus cards** under the title (you need a seating chart). Riders sit under **Needs a card**, **Requested** and **Handed out**. Tap **+** to add a rider who needs one. The button on a row moves the rider on: **Requested**, **Handed out**, then **Clear**, which asks first. A rider with no last name shows "add last name".
+On the **Seats** tab, tap **Bus cards** under the title. Riders sit under **Needs a card**, **Requested** and **Handed out**. Tap **+** to add a rider who needs one. The button on a row moves the rider on: **Requested**, **Handed out**, then **Clear**, which asks first. A rider with no last name shows "add last name".
 
 On a rider's card, **More**, **Bus card** opens the same screen as a row in the list. **Edit** on the card has the last name and student number too.
 
@@ -365,6 +474,8 @@ Enter the **Last name** and **Student number** (both optional). Tap **Copy** bes
 Tap **Add the address** and paste your form's web address; it must start with http or https. To get it from a QR code, open the code with the Camera app and copy the address from Safari. **Open the district's form** then opens it in Safari.
 
 Seats & Beats never fills in the form and sends nothing. Last names, student numbers and the address stay in your own iCloud and follow you to your other devices. A support file shows only each numbered rider's card state.
+
+Part of Seats & Beats Pro.
 
 ## Driving day
 
@@ -398,13 +509,13 @@ This is not legal advice. If you are not sure, ask your transportation office.
 
 **Now Playing** shows the song in big letters, with the rider's name small underneath, and what's next. Nothing needs a tap. After **Done**, a slim bar has play, pause and skip.
 
-**Lock Screen.** On iOS 18 or later, a card shows the rider and who's next, and the Dynamic Island shows the song, until school or 15 minutes paused. The card's round buttons are **Flag**, play, skip and **Mark**.
+**Lock Screen.** On iOS 18 or later, a card shows the rider and who's next, and the Dynamic Island shows the song, until school or 15 minutes paused. The card's round buttons are **Flag**, play, skip and **Mark** (Pro).
 
 **Flag.** The flag left of **Play** keeps the song to review later, parked. Or tell Siri "Flag this song in Seats & Beats". See **Flagged and blocked songs**.
 
-**Mark incident.** With a seating chart, a button below the controls saves an incident's time. See **Marking an incident**. With GPS on, **Mark stop** can show below it; confirm it parked.
+**Mark incident.** With Pro and a seating chart, a button below the controls saves an incident's time. See **Marking an incident**. With GPS on, **Mark stop** can show below it; confirm it parked.
 
-**Corners and the Action button.** Touch and hold the Lock Screen, tap **Customize**, and put **Mark incident** or **Flag this song** in a corner. Or **Settings**, **Action Button**, **Controls**.
+**Corners and the Action button.** Touch and hold the Lock Screen, tap **Customize**, and put **Flag this song** or **Mark incident** (Pro) in a corner. Or **Settings**, **Action Button**, **Controls**.
 
 **Layover.** Between runs it shows **Layover · Run 2 starts 7:55** and a big **Play**.
 
@@ -414,7 +525,7 @@ This is not legal advice. If you are not sure, ask your transportation office.
 
 **If something goes wrong,** a yellow box says what to do. If the app closed, reopen it and tap **RESUME**.
 
-**The ⋯ menu:** **End today's music** asks first. **Start over** forgets today's plays. **Crossfade** is in **Settings**, **Playlist options**.
+**The ⋯ menu:** **End today's music** asks first. **Start over** forgets today's plays. **Crossfade** is in **Settings**, **Music and playlists**.
 
 ### Late starts and early releases
 
@@ -444,9 +555,11 @@ When a rider will be away for part of one day (a field trip, a missed class), se
 
 **What it changes.** The day's music is planned again without them, so the time goes to riders who are aboard. Their song is not lost. It waits for the next day they ride, and a day they miss is never counted against them.
 
+Not riding today is free, with or without Pro.
+
 **What it cannot change.** A part that has started cannot be changed, so after the morning's Play only the afternoon is offered. A run that is playing never changes. **Undo** takes it back, again only for parts that have not started.
 
-**The checklist.** The after-run checklist shows them as not riding. If you mark a rider **Not riding** on the checklist after a run, that is only a note: it changes no music.
+**The checklist.** The after-run checklist (Pro) shows them as not riding. If you mark a rider **Not riding** on the checklist after a run, that is only a note: it changes no music.
 
 It holds for today only. For days they never ride, use **Rides** on the rider's page. See **Which days a rider rides**.
 
@@ -463,7 +576,7 @@ When the songs need more time than a run has, some riders **sit out** that day. 
 - **Who goes first next time:** a rider who sat out.
 - **Taking turns:** a rider who heard their song in the morning lately leans to the afternoon, and the other way round, when there's room.
 - **Sitting out list:** **Sitting out today** on a day's page. Their songs don't play that day, unless a skip frees time while they're aboard.
-- **The weekly limit:** in **Settings**, **Same song at most 2× a week** stops one song filling every day.
+- **The weekly limit:** in **Settings**, **Music and playlists**, **Same song at most 2× a week** stops one song filling every day.
 - **No repeats:** a rider doesn't hear one song two school days running when another of theirs can play.
 - **Skips:** A skipped song doesn't count. Its rider goes first next time. A song's page shows its skips.
 
@@ -493,7 +606,7 @@ To import, tap **⋯**, then **Import a playlist**, with **Goes into** set to **
 
 ### Driver's picks settings
 
-Three settings in **Settings**, **Playlist options**, decide when your picks play:
+Three settings in **Settings**, **Music and playlists**, under **Driver's picks**, decide when your picks play:
 
 - **Fill gaps with driver's picks:** before a pickup, a pick plays instead of a rider's song that would start before they board.
 - **Keep music going to the end:** after the riders' songs, picks play until the run ends.
@@ -523,13 +636,13 @@ Hear something that doesn't belong on the bus? **Flag** it in one tap and decide
 
 #### Reviewing, parked
 
-The **Week** tab shows **Flagged songs** and a badge. Tap one; **Play from** starts just before your tap. Then: **Keep it**, **Switch to the clean version** (every rider's copy), **Remove** from a rider's list or your picks, **Okay for…** (a pick's ages), or **Block**. A song that is a rider's and a pick offers both. Reviewed flags stay 30 days.
+The **Week** tab shows **Flagged songs** and a badge. Tap one; **Play from** starts just before your tap; **See lyrics in Apple Music** opens the song. Then: **Keep it**, **Switch to the clean version** (every rider's copy), **Remove** from a rider's list or your picks, **Okay for…** (a pick's ages), or **Block**. A song that is a rider's and a pick offers both. Reviewed flags stay 30 days.
 
 #### Blocking
 
 Blocking a song covers every version, clean and explicit; live versions and remixes are separate songs. Blocking an artist covers any song crediting them. It asks first, removes the songs from riders' lists and your picks, and they can't be added again (search greys them). Block from a flag, a rider's song page or a pick's menu (touch and hold).
 
-**Settings**, **Blocked songs and artists** lists them; swipe to **Unblock**. That removes nothing, and songs the block removed don't come back.
+**Settings**, **Music and playlists**, **Blocked songs and artists** lists them; swipe to **Unblock**. That removes nothing, and songs the block removed don't come back.
 
 **Start a new school year** clears flags and keeps blocks.
 
@@ -586,11 +699,11 @@ A song can't be on the same rider's list twice. If you pick one that's already t
 
 To check a song's words, tap **See lyrics in Apple Music** under a search result. It opens that exact version in Music, where the lyrics button is. "No lyrics in Apple Music" means there are none; "This song isn't on Apple Music any more" means it's gone.
 
-To allow explicit songs, go to **Settings** (the gear at the top right), then **Playlist options**, and turn off **Clean songs only**.
+To allow explicit songs, go to **Settings** (the gear at the top right), then **Music and playlists**, and turn off **Clean songs only**.
 
 **Long songs** use up a lot of the ride, and leave less room for other riders. Seats & Beats warns you with an orange note, "Longer than 5 minutes", when you pick one.
 
-In **Settings**, under **Playlist options**, **Flag long songs** turns the warning on or off. While it's on, **Longer than 5 min** sets the cutoff, from 3 to 10 minutes.
+In **Settings**, **Music and playlists**, **Flag long songs** turns the warning on or off. While it's on, **Longer than 5 min** sets the cutoff, from 3 to 10 minutes.
 
 The warning is only a heads-up. The song still plays. If the day gets too crowded, a rider may sit out. Ask for a shorter song if that keeps happening.
 
@@ -604,13 +717,13 @@ The **Week** tab shows one line, like **Playlists up to date**. Tap it for detai
 
 **A card appears only when you need to act:** Apple Music isn't connected, a sync failed, or a Bus playlist was deleted. It says what to tap.
 
-To sync by hand, turn off **Keep playlists up to date automatically** in **Settings** (the gear at the top right), under **Playlist options**, then tap **Sync** on **Week**. Sample riders pause it until you remove them in **Settings**.
+To sync by hand, turn off **Keep playlists up to date automatically** in **Settings** (the gear at the top right), **Music and playlists**, then tap **Sync** on **Week**. Sample riders pause it until you remove them in **Settings**.
 
 Playlists from when the app was called Bus DJ are still used. You won't get second copies.
 
 **On a new iPhone**, syncing waits for your data from iCloud and reuses the Bus playlists already there. If it says **Bus playlists not found** and you deleted them, tap it, then **Sync now**.
 
-**Already have playlists?** Tap **⋯** on the **Songs** tab, then **Import a playlist**. **Test mode** (in **Settings**) writes **TEST Bus –** playlists.
+**Already have playlists?** Tap **⋯** on the **Songs** tab, then **Import a playlist**. **Test mode** (in **Settings**, **Music and playlists**) writes **TEST Bus –** playlists.
 
 ### Save cellular data
 
@@ -630,7 +743,7 @@ If a downloaded song won't play, Seats & Beats streams it instead. You don't nee
 
 Apple does not let apps set playlist pictures, so Seats & Beats makes them: one for each weekday, and one for Driver's Picks. Each cover shows the logo and the day. You only do this once. Seats & Beats keeps updating the same playlists, so the covers stay.
 
-1. Go to **Settings** (the gear at the top right), then **Playlist covers**.
+1. Go to **Settings** (the gear at the top right), then **Music and playlists**, then **Playlist covers**.
 2. Tap **Save all six to Photos**. If asked, let Seats & Beats add to Photos.
 3. Open the Music app, then **Library**, then **Playlists**, then **Bus – Monday**.
 4. Tap **⋯**, then **Edit**.
@@ -689,7 +802,7 @@ Open **Settings** and tap **Recent activity** to see what changed and what playe
 
 **The filters.** **All** shows everything. **Changes** is what you edited: riders, songs, stops, runs, seating and settings. **Music** is what played. **Sync** is playlist updates and your iCloud backup.
 
-Marks, notes and checked runs show too, and so do incidents, reports, rewards, bus cards, tips and the GPS test. They say that something happened, never a name or your words.
+Marks, notes and checked runs show too, and so do incidents, reports, rewards, bus cards, scans, tips, the GPS test and Seats & Beats Pro starting or ending. They say that something happened, never a name or your words.
 
 **A run is one line.** Tap it to see the run song by song: when you pressed Play, whose song played, any skip or pause, and how the run ended. Times are when each song started on this iPhone.
 
@@ -703,15 +816,15 @@ Marks, notes and checked runs show too, and so do incidents, reports, rewards, b
 
 If something isn't working, the person helping you may ask to see your setup. Open **Settings** and tap **Share a support file**.
 
-**What's in it.** Your runs, stops, schools and their times. Each rider's grade, boy or girl, stop, school and songs (as song and artist numbers). Driver's picks, the last 8 weeks played, seating charts and connections. It shows that a numbered rider got a mark, was up front or not riding, never a mark's name or your words; incidents, rewards, bus cards likewise. GPS is numbers only: stops located, how early or late the bus reached each stop, in seconds (never where), and for a stop not found yet, drives, separate spots and how far apart.
+**What's in it.** Your runs, stops, schools and their times. Each rider's grade, boy or girl, stop, school and songs (as song and artist numbers). Driver's picks, the last 8 weeks played, seating charts, connections and a count of scanned song lists. It shows that a numbered rider got a mark, was up front or not riding, never a mark's name or your words; incidents, rewards, bus cards likewise. GPS is numbers only: stops located, how early or late the bus reached each stop, in seconds (never where), and for a stop not found yet, drives, separate spots and how far apart.
 
-**Recent activity, and this iPhone.** The last 14 days of Recent activity, with no names; this iPhone's model, iOS version, free storage and settings such as Low Power Mode; your app settings; and whether Apple Music and iCloud work.
+**Recent activity, and this iPhone.** The last 14 days of Recent activity; this iPhone's model, iOS version, free storage and settings such as Low Power Mode; your app settings; whether Seats & Beats Pro is on (never a price or a date); and whether Apple Music and iCloud work.
 
-**What's never in it.** Nothing you typed: no names, student numbers, notes, reward's name, form address, names of marks or bus number. No location, no Apple ID, no iPhone name. Riders show as "Rider 7", stops as "Stop 4".
+**What's never in it.** Nothing you typed: no names, student numbers, notes, reward's name, form address, names of marks or bus number. No location, no Apple ID, no iPhone name. Riders show as "Rider 7".
 
-**It has no names, but it isn't secret.** Someone who knows your route could work out who a rider is from a grade and a stop. Share it only with the person helping you. Nothing is sent unless you share it.
+**It has no names, but it isn't secret.** Someone who knows your route could work out a rider from a grade and stop. Share it only with whoever is helping you.
 
-**Who is who** turns "Rider 7" back into a name. It stays on your iPhone.
+**Who is who** turns "Rider 7" back into a name, on this iPhone only.
 
 ### GPS
 
@@ -741,7 +854,7 @@ With **Use GPS** on, two switches appear under it in **Settings**, **GPS**, both
 
 **Pause at school.** Riders' songs are planned to end before the bell, so no rider's song plays as they get off. Driver's picks fill the last minutes and play on at school while riders are still aboard. At the bell the music pauses, whatever is playing, and Now Playing says "Paused at school at …" until you press Play. Arrive after the bell: it pauses as you pull in. An afternoon run never pauses this way.
 
-**Keep up with the bus.** Running late? The rest of the run's songs are moved so riders still hear theirs. It only happens when more riders hear their song, and never cuts the song playing.
+**Keep up with the bus.** Late or early? The rest of the run's songs move so riders still hear theirs, never cutting the song playing. A rider already off the bus gets no song and goes first next time. At an afternoon stop the bus usually reaches early, songs end that much sooner.
 
 **Fair rotation.** Who heard their song is judged from when the bus really stopped at each stop. A stop GPS missed is judged on its planned time, so it never counts against a rider.
 
@@ -777,13 +890,14 @@ Seats & Beats collects nothing about you or your riders.
 
 - **Where your data lives.** Riders, stops, songs, seating charts, marks, notes and play history stay on this iPhone and in your own private iCloud. The developer cannot see them.
 - **What leaves your iPhone.** A support file, a report, a seating chart or an incident summary leaves your iPhone only when you share or copy it. A support file has no names.
-- **Rider notes.** Marks, notes, incidents, rewards and bus card details are yours alone, in your own iCloud. A report or incident summary has names and your words in it. **Copy** keeps text on this iPhone for ten minutes.
+- **Rider notes.** Marks, notes, incidents, rewards and bus card details are yours alone, in your own iCloud. A report or incident summary has names and your words in it.
 - **Recent activity.** What happened in the app for 14 days, with no names, sent only inside a support file you share.
-- **No ads, no analytics, no tracking.** Nothing is sent to advertisers or anyone else.
+- **No ads, no analytics, no tracking.**
 - **Apple Music.** Used only to search for, play and preview songs, and keep the bus playlists up to date.
 - **Location.** Only if you turn on GPS (or a GPS test drive), and a position is read only while a run's music plays, except briefly after it ends. iPhone's blue marker can show in a pause; no position is read. GPS keeps where your stops are and when the bus reached them, saved on this iPhone and in your iPhone's own backup. Nothing is sent anywhere; a support file has no locations.
+- **Seats & Beats Pro.** Apple handles payment; the app learns only whether Pro is on, kept on this iPhone.
 
-You can erase everything any time in **Settings** (the gear at the top right), under **Reset**.
+You can erase everything any time in **Settings**, under **Reset**.
 
 ## Troubleshooting
 
