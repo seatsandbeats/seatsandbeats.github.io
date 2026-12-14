@@ -828,25 +828,27 @@ If something isn't working, the person helping you may ask to see your setup. Op
 
 ### GPS
 
-Optional, and off unless you turn it on. Seats & Beats learns where your stops are and when the bus really gets there.
+Optional, and off until you turn it on. It learns where your stops are and when the bus gets there.
 
 #### Turning it on
 
-Parked, with your music stopped, open **Settings**, **GPS**, and turn on **Use GPS**. When iPhone asks, choose **While Using the App**. Learning starts with your next run's music. iPhone's blue marker may show during a run; no position is read while paused. More in **GPS while you drive**.
+Parked, music stopped, open **Settings**, **GPS** and turn on **Use GPS**. When asked, choose **While Using the App**. Learning starts with your next run's music. iPhone's blue marker may show during a run; no position is read while paused. More in **GPS while you drive**.
 
 #### Learning your stops
 
-Drive each run as usual. A stop is where the bus stops on most days, so a traffic pause doesn't count. Parked, the Week tab says how many are found: **Save** keeps them; **Review** opens **Stop locations**.
+A stop is where the bus stops on most days, not a traffic pause. The Week tab says how many are found: **Save** keeps them; **Review** opens **Stop locations**.
 
-For a stop still not found after two drives, tap **Mark stop** on Now Playing while stopped there. Parked, the Week tab shows your mark with its best guess: **Save** or **Discard**. Mark the second of two stops closer than 30 metres. If a stop moves, choose **Forget this location** on its row; it is learned again.
+For a stop not found after two drives, tap **Mark stop** on Now Playing while stopped there. Parked, the Week tab shows your mark and its guess: **Save** or **Discard**. Mark the second of two stops closer than 30 metres. If a stop moves, choose **Forget this location** on its row to learn it again.
+
+If the bus reaches two neighbouring stops in the opposite order to your list, the Week tab asks: **Forget both** to learn them again, or **They're right**.
 
 #### Real stop times
 
-On a typical recent day, a stop 2 minutes early or 3 minutes late is offered a new time; tick the ones you want.
+A stop usually 2 minutes early or 3 minutes late is offered a new time; tick the ones you want.
 
 #### What it keeps
 
-Stop locations and times are saved on this iPhone and in your iPhone's own backup, and never sent. A support file has only how early or late each stop was. Nothing is tracked without music, except a short stretch after it ends. **Forget all locations** removes them.
+Stop locations and times are saved on this iPhone and in your iPhone's own backup, and never sent. A support file has only how early or late each stop was. Nothing is tracked without music, except briefly after it ends. **Forget all locations** removes them.
 
 ### GPS while you drive
 
