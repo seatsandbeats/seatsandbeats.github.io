@@ -41,7 +41,7 @@ Seats & Beats is made of parts. You choose them when you first open the app and 
 - **Reports.** A rider's report, or a summary for the principal.
 - **Weekly rewards.** Riders suggested for a weekly reward, fairly.
 - **Bus cards.** Who needs a bus card, who has asked, and who has one.
-- **GPS.** Learns where your stops are and suggests real stop times. It goes with riders' music; turn it on in Settings, then GPS.
+- **GPS.** Learns where your stops are; suggests stop times unless off. It goes with riders' music; turn it on in Settings, then GPS.
 
 **Pro.** Seating, notes, incidents, reports, rewards and bus cards are Seats & Beats Pro, marked **Pro**. Without Pro, their switches stay as you set them, the **Seats** tab offers Pro, and the lists on the Riders tab are hidden. See **Free and Pro**.
 
@@ -483,15 +483,15 @@ What to do each morning and afternoon. Once the music is playing, you should not
 
 ### Pressing play
 
-The plan works when music starts on time.
-
 - **Morning:** at your run's **Press play** time, tap the yellow card on the **Week** tab.
-- **One run each way:** pause at school. The music stops when the morning's songs are done, or 15 minutes after its planned end. Early finish: driver's picks carry on up to 20 minutes. Tap **PLAY AFTERNOON RUN** as you leave, even minutes early: the afternoon is timed from it.
+- **One run each way:** pause at school. The music stops when the morning's songs are done, or 15 minutes after its planned end. Early finish: picks carry on up to 20 minutes. Tap **PLAY AFTERNOON RUN** as you leave; it times the afternoon.
 - **More runs:** with **Between runs** set to **Pause**, the music stops at the end of each run; tap **Play** for the next one. With **Keep picks playing**, picks play until you tap **Start Run 2**. See **Runs, schools and the layover**.
 
-**Which run.** With more than one run, a chooser under the yellow card (**AM 1 | AM 2 | PM 1**) picks the run by the clock; tap another to start there. Before the afternoon, pick that run to start early. Each run is timed from its Play.
+**Which run.** With more than one run, a chooser under the yellow card (**AM 1 | AM 2 | PM 1**) picks the run by the clock. Tap one to start there.
 
-**Slow roads?** Pick **Slow +10%** or **Slow +20%** under the yellow card before pressing play; it resets daily. GPS hides it when it can follow every run.
+**Slow roads?** Pick **Slow +10%** or **Slow +20%** under the yellow card first; it resets daily. GPS hides it when it follows every run.
+
+**Another day's page?** The yellow bar is only on today's page. Another day's songs are in **⋯**, and it asks first; they count for that day, without picks or GPS.
 
 **Late?** Up to 45 minutes late, the timing moves with your press. If your first Play comes after the morning run was due to end, the app asks which run you're starting, while parked. See **Late starts and early releases**.
 
@@ -828,23 +828,23 @@ If something isn't working, the person helping you may ask to see your setup. Op
 
 ### GPS
 
-Optional, and off until you turn it on. It learns where your stops are and when the bus gets there.
+Optional, off until you turn it on. It learns your stops and when the bus reaches them.
 
 #### Turning it on
 
-Parked, music stopped, open **Settings**, **GPS** and turn on **Use GPS**. When asked, choose **While Using the App**. Learning starts with your next run's music. iPhone's blue marker may show during a run; no position is read while paused. More in **GPS while you drive**.
+Parked, music stopped, open **Settings**, **GPS** and turn on **Use GPS**. When asked, choose **While Using the App**. iPhone's blue marker may show during a run; no position is read while paused. More in **GPS while you drive**.
 
 #### Learning your stops
 
-A stop is where the bus stops on most days, not a traffic pause. The Week tab says how many are found: **Save** keeps them; **Review** opens **Stop locations**.
+The Week tab says how many stops are found: **Save** keeps them; **Review** opens **Stop locations**.
 
-For a stop not found after two drives, tap **Mark stop** on Now Playing while stopped there. Parked, the Week tab shows your mark and its guess: **Save** or **Discard**. Mark the second of two stops closer than 30 metres. If a stop moves, choose **Forget this location** on its row to learn it again.
+For a stop not found after two drives, tap **Mark stop** on Now Playing while stopped there. Parked, the Week tab shows your mark and its guess: **Save** or **Discard**. Mark the second of two stops closer than 30 metres. If a stop moves, **Forget this location** on its row learns it again.
 
-If the bus reaches two neighbouring stops in the opposite order to your list, the Week tab asks: **Forget both** to learn them again, or **They're right**.
+If the bus reaches two neighbouring stops out of your list's order, the Week tab asks: **Forget both** to relearn them, or **They're right**. Until you answer, neither is used.
 
 #### Real stop times
 
-A stop usually 2 minutes early or 3 minutes late is offered a new time; tick the ones you want.
+Nothing changes until you tick a time and tap **Update**. Suggestions keep your first stop's time and follow the usual drive between stops, so a late school start doesn't move them. **Suggest stop times** in Settings → GPS turns them off.
 
 #### What it keeps
 
@@ -852,11 +852,11 @@ Stop locations and times are saved on this iPhone and in your iPhone's own backu
 
 ### GPS while you drive
 
-With **Use GPS** on, two switches appear under it in **Settings**, **GPS**, both on. Neither acts on a run with no saved locations.
+With **Use GPS** on, three switches appear under it in **Settings**, **GPS**, all on. None acts on a run with no saved locations.
 
 **Pause at school.** Riders' songs are planned to end before the bell, so no rider's song plays as they get off. Driver's picks fill the last minutes and play on at school while riders are still aboard. At the bell the music pauses, whatever is playing, and Now Playing says "Paused at school at …" until you press Play. Arrive after the bell: it pauses as you pull in. An afternoon run never pauses this way.
 
-**Keep up with the bus.** Late or early? The rest of the run's songs move so riders still hear theirs, never cutting the song playing. A rider already off the bus gets no song and goes first next time. At an afternoon stop the bus usually reaches early, songs end that much sooner.
+**Keep up with the bus.** Late or early? The rest of the run's songs move so riders still hear theirs, never cutting the song playing. A rider already off the bus gets no song and goes first next time. An afternoon stop the bus usually reaches early ends songs up to 2 minutes sooner. Your typed times never change.
 
 **Fair rotation.** Who heard their song is judged from when the bus really stopped at each stop. A stop GPS missed is judged on its planned time, so it never counts against a rider.
 
